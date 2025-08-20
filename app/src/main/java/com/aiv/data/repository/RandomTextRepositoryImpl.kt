@@ -17,6 +17,7 @@ class RandomTextRepositoryImpl(
 
     companion object {
         private const val AUTHORITY = "com.iav.contestdataprovider"
+        private const val MIME_TYPE = "vnd.android.cursor.dir/text"
         private const val DATA_COLUMN_NAME = "data"
         private val CONTENT_URI = Uri.parse("content://$AUTHORITY/text")
     }
